@@ -21,6 +21,8 @@
   <a href="https://www.linkedin.com/in/tech-builders-atu-4b7998446">LinkedIn</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="mailto:techbuilders@atu.edu.tr">techbuilders@atu.edu.tr</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="mailto:atutechbuilders@gmail.com">atutechbuilders@gmail.com</a>
 </p>
 
 ## What we build
@@ -134,7 +136,8 @@ made for a real day: a university booth, an event night, the club's own website.
 
 We are looking for sponsors for our events, booths and projects. If your company would like to
 support students who build things, write to us at
-[techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr).
+[techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr) or
+[atutechbuilders@gmail.com](mailto:atutechbuilders@gmail.com).
 
 ---
 
@@ -153,4 +156,5 @@ topluluğu. Fikirden ürüne: birlikte öğrenir, birlikte inşa ederiz.
   sunucu odası ve ilk üç turun cevaplarıyla açılan kasa. Geliştiriliyor, ekran görüntüleri
   tasarım bitince gelecek.
 
-Sponsorluk için: [techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr)
+Sponsorluk için: [techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr) veya
+[atutechbuilders@gmail.com](mailto:atutechbuilders@gmail.com)
